@@ -35,6 +35,10 @@ This project is a pipeline-based intelligent agricultural system that analyzes s
 - Real-time prediction system
 
 
+## 📓 Notebook
+The project is implemented in Google Colab using Python and can be directly executed.
+
+
 ## 👩‍💻 Project Type
 Academic Machine Learning / Deep Learning Project  
 
